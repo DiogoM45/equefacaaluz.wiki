@@ -49,16 +49,6 @@
 
 <img width="265" height="254" alt="area" src="https://github.com/user-attachments/assets/aadde3fd-fd5f-4029-b4ba-a2401b9b4cf9" />
 
-<h2>Comparação</h2>
-<div data-assistant-markdown-table="" data-assistant-table=""><div data-assistant-markdown-table-scroller="">
-Tipo | Funcionamento | Exemplo
--- | -- | --
-Directional | Luz em uma direção | Sol
-Point | Luz em todas as direções | Lâmpada
-Spot | Luz em formato de cone | Lanterna
-Area | Luz a partir de uma superfície | Janela
-
-
 </div></div>
 <h2>Conclusão</h2>
 <p>Cada tipo de luz possui uma finalidade específica. A combinação entre elas permite criar diferentes ambientes e efeitos de iluminação dentro do Unity.</p>
